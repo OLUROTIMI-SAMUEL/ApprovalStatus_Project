@@ -1,0 +1,394 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{451419D7-A50E-425A-BF6F-163BC75FB299}|TaskProject.Tests\\TaskProject.Tests.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject.tests\\taskproject.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{451419D7-A50E-425A-BF6F-163BC75FB299}|TaskProject.Tests\\TaskProject.Tests.csproj|solutionrelative:taskproject.tests\\taskproject.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{451419D7-A50E-425A-BF6F-163BC75FB299}|TaskProject.Tests\\TaskProject.Tests.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{451419D7-A50E-425A-BF6F-163BC75FB299}|TaskProject.Tests\\TaskProject.Tests.csproj|solutionrelative:taskproject.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\models\\paginationparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\models\\paginationparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\services\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\services\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\services\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\services\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\models\\taskstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\models\\taskstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\dto\\updatetaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\dto\\updatetaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\services\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\services\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\dto\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\dto\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\dto\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\dto\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\migrations\\20250801224029_initial-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\migrations\\20250801224029_initial-migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|c:\\users\\samuel olurotimi\\source\\repos\\taskproject\\taskproject\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C12FD394-997E-4535-A324-0332BAEF8007}|TaskProject\\TaskProject.csproj|solutionrelative:taskproject\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaskProject.Tests",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject.Tests\\TaskProject.Tests.csproj",
+              "RelativeDocumentMoniker": "TaskProject.Tests\\TaskProject.Tests.csproj",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject.Tests\\TaskProject.Tests.csproj",
+              "RelativeToolTip": "TaskProject.Tests\\TaskProject.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-05T12:59:54.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "TaskProject.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "TaskProject.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:55:35.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PaginationParams.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Models\\PaginationParams.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Models\\PaginationParams.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Models\\PaginationParams.cs",
+              "RelativeToolTip": "TaskProject\\Models\\PaginationParams.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:33:33.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Services\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Services\\TaskRepository.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Services\\TaskRepository.cs",
+              "RelativeToolTip": "TaskProject\\Services\\TaskRepository.cs",
+              "ViewState": "AgIAADQAAACAmZmZmZkVwEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:12:31.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ITaskRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Services\\ITaskRepository.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Services\\ITaskRepository.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Services\\ITaskRepository.cs",
+              "RelativeToolTip": "TaskProject\\Services\\ITaskRepository.cs",
+              "ViewState": "AgIAAAYAAADAmZmZmZkdwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:11:48.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\appsettings.json",
+              "RelativeDocumentMoniker": "TaskProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\appsettings.json",
+              "RelativeToolTip": "TaskProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T22:58:06.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskProject\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAAAHkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:32:26.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Services\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Services\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Services\\MappingProfile.cs",
+              "RelativeToolTip": "TaskProject\\Services\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:31:01.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TaskResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\DTO\\TaskResponseDto.cs",
+              "RelativeDocumentMoniker": "TaskProject\\DTO\\TaskResponseDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\DTO\\TaskResponseDto.cs",
+              "RelativeToolTip": "TaskProject\\DTO\\TaskResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:27:33.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\DTO\\UpdateTaskDto.cs",
+              "RelativeDocumentMoniker": "TaskProject\\DTO\\UpdateTaskDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\DTO\\UpdateTaskDto.cs",
+              "RelativeToolTip": "TaskProject\\DTO\\UpdateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:25:59.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateTaskDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\DTO\\CreateTaskDto.cs",
+              "RelativeDocumentMoniker": "TaskProject\\DTO\\CreateTaskDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\DTO\\CreateTaskDto.cs",
+              "RelativeToolTip": "TaskProject\\DTO\\CreateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T00:25:09.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TaskProject\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAIAAABgZmZmZmYuwDMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:57:23.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Services\\JwtService.cs",
+              "RelativeToolTip": "TaskProject\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:53:05.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "TaskProject\\DTO\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "TaskProject\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:48:46.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\DTO\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "TaskProject\\DTO\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\DTO\\RegisterDto.cs",
+              "RelativeToolTip": "TaskProject\\DTO\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:47:59.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250801224029_Initial-migration.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Migrations\\20250801224029_Initial-migration.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Migrations\\20250801224029_Initial-migration.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Migrations\\20250801224029_Initial-migration.cs",
+              "RelativeToolTip": "TaskProject\\Migrations\\20250801224029_Initial-migration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T22:40:30.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Program.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Program.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Program.cs",
+              "RelativeToolTip": "TaskProject\\Program.cs",
+              "ViewState": "AgIAABkAAAAgZmZmZmYkwCQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T17:56:58.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Infrastructure\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "TaskProject\\Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAABYZmZmZmYkwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T17:48:24.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Models\\TaskItem.cs",
+              "RelativeToolTip": "TaskProject\\Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T17:39:21.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Models\\User.cs",
+              "RelativeToolTip": "TaskProject\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T17:36:09.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskState.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Models\\TaskState.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Models\\TaskState.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Models\\TaskState.cs",
+              "RelativeToolTip": "TaskProject\\Models\\TaskState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T17:35:27.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "TaskProject\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\SAMUEL OLUROTIMI\\source\\repos\\TaskProject\\TaskProject\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "TaskProject\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABUAAADw//////84wB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T17:12:24.611Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
